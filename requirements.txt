@@ -1,0 +1,31 @@
+# 深度学习框架
+torch>=1.8.0
+torchvision>=0.9.0
+
+# 数据处理
+numpy>=1.19.0
+scipy>=1.5.0
+h5py>=3.0.0
+pandas>=1.2.0
+
+# 可视化
+matplotlib>=3.3.0
+seaborn>=0.11.0
+tensorboard>=2.4.0
+
+# 配置管理
+pyyaml>=5.4.0
+easydict>=1.9
+
+# 评估指标
+scikit-learn>=0.24.0
+
+# 进度条
+tqdm>=4.60.0
+
+# 日志
+colorlog>=5.0.0
+
+# 其他工具
+opencv-python>=4.5.0
+pillow>=8.0.0
